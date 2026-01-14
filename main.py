@@ -1,4 +1,11 @@
-def is_palindrome(word):
+def is_polindrome(word):
+    """
+    used to check if word is a polindrome
+
+    function gets 1 argument, if a word is spelled the same both from left and from right
+    function returns true, 
+    if not function returns false
+    """
     reversed=word[::-1]   #stackoverflow goated
     if reversed==word:
         return True
